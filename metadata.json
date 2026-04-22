@@ -1,0 +1,6 @@
+{
+  "name": "EcoCycle MBMC",
+  "description": "A smart reverse logistics system for Mira Bhayandar Municipal Corporation to manage ecommerce waste using AI classification and real-time analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-100 text-slate-800 antialiased;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .sleek-card {
+    @apply bg-white rounded-xl border border-slate-200 shadow-sm transition-all duration-200;
+  }
+  
+  .sleek-sidebar {
+    @apply bg-slate-900 text-white border-r border-slate-700 w-64 flex flex-col h-full;
+  }
+  
+  .sleek-header {
+    @apply h-16 bg-white border-b border-slate-200 px-8 flex items-center justify-between sticky top-0 z-30;
+  }
+}
